@@ -22,11 +22,7 @@ description: ドローン友の会のコラム一覧。制度の背景や機体�
     {%- endif %}
 
     {%- if site.posts.size > 0 %}
-    {%- comment -%} pinned: true の記事を先頭に固定し、残りは新しい順 {%- endcomment -%}
-    {%- assign pinned_posts = site.posts | where: "pinned", true %}
-    {%- assign other_posts = site.posts | where_exp: "p", "p.pinned != true" %}
-    {%- assign ordered_posts = pinned_posts | concat: other_posts %}
-    {% include column-cards.html posts=ordered_posts %}
+    {% include column-cards.html posts=site.posts %}
     {%- else %}
     <p class="col-empty">記事は準備中です。</p>
     {%- endif %}

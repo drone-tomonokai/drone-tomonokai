@@ -353,10 +353,7 @@ layout: null
         <h2>もう一歩、<wbr>詳しく<wbr>知りたい<wbr>ときは。</h2>
         <p>制度の<wbr>背景や<wbr>機体選び、<wbr>練習の<wbr>コツまで。<wbr>ドローン友の会が<wbr>まとめた<wbr>読みものです。</p>
       </div>
-      {%- comment -%} pinned: true の記事を先頭に固定し、残りは新しい順 {%- endcomment -%}
-      {% assign pinned_posts = site.posts | where: "pinned", true %}
-      {% assign other_posts = site.posts | where_exp: "p", "p.pinned != true" %}
-      {% assign latest = pinned_posts | concat: other_posts | slice: 0, 7 %}
+      {% assign latest = site.posts | slice: 0, 7 %}
       {% include column-cards.html posts=latest %}
       <div class="col-more"><a class="btn-ghost" href="{{ '/columns/' | relative_url }}">コラムを<wbr>すべて<wbr>見る</a></div>
     </div>
