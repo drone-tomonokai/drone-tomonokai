@@ -148,12 +148,6 @@ layout: null
 .author-h{font-size:13px;font-weight:700;color:var(--ink-2);flex:none}
 .author-txt{font-weight:900;font-size:16.5px;flex:1 1 320px}
 .author-link{font-weight:700;font-size:14px;color:#000;text-underline-offset:4px;white-space:nowrap}
-.author-story{flex:1 1 100%;display:flex;align-items:center;gap:16px;margin-top:8px;padding-top:16px;border-top:1px solid var(--rule-2);text-decoration:none;color:inherit}
-.author-story-thumb{flex:none;width:128px;aspect-ratio:16/9;border-radius:8px;overflow:hidden;background:var(--paper-2)}
-.author-story-thumb img{width:100%;height:100%;object-fit:cover;display:block}
-.author-story-tag{display:block;font-size:13px;font-weight:700;color:var(--ink-2);margin-bottom:4px}
-.author-story-title{display:block;font-weight:900;font-size:15.5px;line-height:1.6}
-.author-story:hover .author-story-title{text-decoration:underline;text-underline-offset:4px}
 @media (max-width:760px){.author{padding:20px}.author-txt{font-size:15.5px}}
 .source{margin-top:32px;font-size:13.5px;color:var(--ink-2);line-height:2;max-width:78ch}
 .source a{color:#000;font-weight:700}
@@ -392,16 +386,6 @@ layout: null
         <p class="author-h">書いている人</p>
         <p class="author-txt">鹿児島在住の<wbr>ドローンパイロット。<wbr><span class="nb">一等無人航空機操縦士</span>（国家資格）<wbr>保有。</p>
         <a class="author-link" href="{{ '/about/' | relative_url }}">運営者情報を<wbr>見る</a>
-        {%- assign story = site.posts | where_exp: "p", "p.url contains 'my-license-story'" | first %}
-        {%- if story %}
-        <a class="author-story" href="{{ story.url | relative_url }}">
-          <span class="author-story-thumb"><img src="{{ story.image | relative_url }}" alt="" loading="lazy"></span>
-          <span>
-            <span class="author-story-tag">編集長の体験談</span>
-            <span class="author-story-title">{{ story.title }}</span>
-          </span>
-        </a>
-        {%- endif %}
       </div>
       <p class="source">
         参照元：<a href="https://www.mlit.go.jp/koku/koku_tk10_000003.html" target="_blank" rel="noopener">国土交通省<wbr>「無人航空機<wbr>（ドローン・ラジコン機等）の<wbr>飛行ルール」</a>ほか、<wbr>公的機関の<wbr>公表資料。<wbr>当アカウントの<wbr>発信は<wbr>情報提供であり、<wbr>許可申請の<wbr>可否を<wbr>保証するものではありません。
