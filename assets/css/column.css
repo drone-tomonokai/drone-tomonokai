@@ -119,12 +119,3 @@
 .col-head .tag{margin-bottom:14px}
 .prose .btn{color:#fff;text-decoration:none}
 footer .f-sub{margin-top:0;font-weight:500;font-size:13px}
-
-/* ---- 運営者情報：編集長の体験談へのリンク ---- */
-.prose a.story-link{display:flex;align-items:center;gap:18px;margin:28px 0 8px;padding:16px 18px;background:var(--paper-2);border-radius:var(--r);text-decoration:none;color:inherit}
-.story-link-thumb{flex:none;width:140px;aspect-ratio:16/9;border-radius:8px;overflow:hidden;background:#fff}
-.story-link-thumb img{width:100%;height:100%;object-fit:cover;display:block;margin:0}
-.story-link-tag{display:block;font-size:13px;font-weight:700;color:var(--ink-2);margin-bottom:4px}
-.story-link-title{display:block;font-family:var(--f-head);font-weight:900;font-size:16px;line-height:1.6}
-.prose a.story-link:hover .story-link-title{text-decoration:underline;text-underline-offset:4px}
-@media (max-width:560px){.story-link-thumb{width:104px}.story-link-title{font-size:15px}}
