@@ -15,7 +15,7 @@ layout: base
       {%- endif %}
     </header>
 
-    <div class="prose">
+    <div class="prose{% if page.prose_class %} {{ page.prose_class }}{% endif %}">
       {{ content }}
     </div>
 

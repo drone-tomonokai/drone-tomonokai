@@ -5,6 +5,7 @@ tag: About
 permalink: /about/
 description: ドローン友の会の運営者情報。運営者名、保有資格、サイトの目的、広告についてのご案内です。
 lead: ドローン友の会は、ドローン初心者のための情報をまとめたサイトです。
+prose_class: prose-fill
 ---
 
 ## プロフィール
