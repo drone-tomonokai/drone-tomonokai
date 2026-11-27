@@ -102,7 +102,7 @@ image_alt: オレンジの背景に「ドローン本体のほかに、最低限
 
 外でもバッテリーを充電しながら、練習を続けられます。選ぶときは、使う充電器の消費電力（W）が、ポータブル電源の出力（W）に収まるかを確かめます。
 
-{% include rakuten-item.html id="jackery-240" %}
+{% include rakuten-item.html id="jackery-300d" %}
 
 ### 4. モニターフード・サングラス
 

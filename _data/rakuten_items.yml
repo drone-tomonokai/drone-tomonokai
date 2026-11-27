@@ -58,10 +58,10 @@
   comment: フタ付きの丈夫なプラスチック製ボックスで、耐荷重は100kg。20Lから70Lまで大きさを選べます。機体の収納ケースやバッテリー、ランディングパッドが入るか、寸法を確かめて選びます。
   checked: 2026-10-10
 
-- id: jackery-240
-  name: Jackery ポータブル電源 240 New（256Wh・定格300W）
-  url: https://item.rakuten.co.jp/jackery-japan/n-p-240200-bkor-jk2/
-  image: https://thumbnail.image.rakuten.co.jp/@0_mall/jackery-japan/cabinet/13805583/imgrc0119193061.jpg?_ex=300x300
+- id: jackery-300d
+  name: Jackery ポータブル電源 300 D（288Wh・定格300W）
+  url: https://item.rakuten.co.jp/jackery-japan/21-0001-000359/
+  image: https://thumbnail.image.rakuten.co.jp/@0_mall/jackery-japan/cabinet/11282639/imgrc0104507653.jpg?_ex=300x300
   category: ポータブル電源
-  comment: 容量256Wh、定格出力300Wのコンパクトな機種です。使う充電器の消費電力（W）が300W以内か、取扱説明書で確かめてから選びます。
-  checked: 2026-10-10
+  comment: 容量288Wh、定格出力300Wのコンパクトな機種です。使う充電器の消費電力（W）が300W以内か、取扱説明書で確かめてから選びます。
+  checked: 2026-11-27
