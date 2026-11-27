@@ -17,6 +17,11 @@ lead: ドローン友の会は、ドローン初心者のための情報をま�
 
 趣味で飛ばしていた頃につまずいたことや、資格取得で学んだことを、これから始める方に向けてお伝えしています。
 
+{% assign story = site.posts | where_exp: "p", "p.url contains 'my-license-story'" | first -%}
+{%- if story -%}
+<a class="story-link" href="{{ story.url | relative_url }}"><span class="story-link-thumb"><img src="{{ story.image | relative_url }}" alt="" loading="lazy"></span><span><span class="story-link-tag">編集長の体験談</span><span class="story-link-title">{{ story.title }}</span></span></a>
+{%- endif %}
+
 ## 運営者
 
 | 項目 | 内容 |
