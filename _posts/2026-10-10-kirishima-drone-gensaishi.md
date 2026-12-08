@@ -2,8 +2,10 @@
 title: 霧島市の14歳が、全国最年少の「ドローン減災士」に
 description: 鹿児島県霧島市の中学3年生が、災害の現場でドローンを役立てる民間資格「ドローン減災士」に、全国最年少で認定されました。ニュースの内容と、ドローン減災士がどんな資格かをまとめました。
 category: ニュース
-image: /assets/img/columns/kirishima-drone-gensaishi.png
-image_alt: オレンジの背景に「霧島市の14歳が、全国最年少の『ドローン減災士』に」の文字と、ドローン・雨雲・地図のピン・ハートのアイコン
+image: /assets/img/columns/kirishima-drone-gensaishi.jpg
+image_alt: 「全国最年少のドローン減災士は？」の問いと「霧島市の中学3年生（14歳）」の答え。背景は霧島の高原の桜と山の写真で、ドローンのカメラ画面のような枠つき
+image_credit: Arinal Izzah
+image_credit_url: https://unsplash.com/photos/7yJsSalH-zw
 ---
 
 鹿児島から、うれしいニュースです。霧島市の中学3年生（14歳）が、災害の現場でドローンを役立てるための民間資格「ドローン減災士」に、全国最年少で認定されました。南日本新聞やFNNプライムオンラインが伝えています。

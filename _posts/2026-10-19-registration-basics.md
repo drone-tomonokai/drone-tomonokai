@@ -3,8 +3,10 @@ title: 買う前に知っておきたい「100g」の境界線 — 機体登録�
 description: 100g以上のドローンは、国への登録が済むまで屋外で飛ばせません。重さの数え方から、登録記号・リモートIDまで、最初に押さえる3点をまとめました。
 category: 制度・ルール
 date: 2026-10-19 20:00:00 +0900
-image: /assets/img/columns/registration-basics.png
-image_alt: オレンジの背景に「買う前に知っておきたい『100g』の境界線」の文字と、ドローン・はかり・登録記号のラベル・電波のアイコン
+image: /assets/img/columns/registration-basics.jpg
+image_alt: 「そのドローン、登録が必要？」の問いと「100g以上なら登録が必要」の答え。背景は神奈川県の相模川に浮かぶ小島と道路を空から写した写真で、ドローンのカメラ画面のような枠つき
+image_credit: Roman Davydko
+image_credit_url: https://unsplash.com/photos/2f1pGwCV2Ik
 ---
 
 ドローンを買って、箱を開けて、そのまま近所で試し飛行。実はこれ、機体によっては**それだけで違反**になります。分かれ目は「100g」です。

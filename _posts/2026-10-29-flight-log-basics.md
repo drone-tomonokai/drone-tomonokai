@@ -3,8 +3,10 @@ title: 飛行日誌は、つけたほうがいい？ 様式のもらい方と書
 description: ドローンの「飛行日誌」とは何か、義務になる場面と推奨される場面、様式のもらい方、書く項目の基本を、国土交通省の資料にそって整理します。
 category: 制度・ルール
 date: 2026-10-29 20:00:00 +0900
-image: /assets/img/columns/flight-log-basics.png
-image_alt: オレンジの背景に「飛行日誌は、つけたほうがいい？」の文字と、ドローン・ノート・チェックの付いた紙・時計のアイコン
+image: /assets/img/columns/flight-log-basics.jpg
+image_alt: 「飛行日誌は、つけないとダメ？」の問いと「特定飛行なら義務。罰金もある」の答え。背景は新潟県十日町の棚田と山の写真で、ドローンのカメラ画面のような枠つき
+image_credit: Nichika Sakurai
+image_credit_url: https://unsplash.com/photos/Ey7Riu0FRv0
 ---
 
 飛ばすのに慣れてくると、「飛行日誌って、つけなきゃいけないの？」「様式はどこでもらうの？」と気になってきます。この記事では、国土交通省の資料をもとに、飛行日誌の基本をまとめます。

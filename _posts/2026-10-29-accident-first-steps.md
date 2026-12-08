@@ -3,8 +3,10 @@ title: 万一の事故のとき、まずやること。救護と報告の基本�
 description: ドローンで人や物にぶつけてしまったら、まず何をするのか。飛行の中止・救護・国への報告という航空法の決まりと、報告が必要になる場面、報告のしかたを国土交通省の資料にそってまとめます。
 category: 制度・ルール
 date: 2026-10-29 20:30:00 +0900
-image: /assets/img/columns/accident-first-steps.png
-image_alt: オレンジの背景に「万一の事故のとき、まずやること」の文字と、ドローン・救急箱・電話・報告書のアイコン
+image: /assets/img/columns/accident-first-steps.jpg
+image_alt: 「ぶつけてしまったら、まず何をする？」の問いと「止める・助ける・知らせる」の答え。背景は曇り空の海岸線の写真で、ドローンのカメラ画面のような枠つき
+image_credit: Shai Pal
+image_credit_url: https://unsplash.com/photos/PfMAvZacBoQ
 ---
 
 どんなに気をつけていても、機体が人や物にぶつかる可能性はゼロにはなりません。そのとき慌てないために、航空法で決められている「事故のときにやること」を、国土交通省の資料をもとにまとめます。

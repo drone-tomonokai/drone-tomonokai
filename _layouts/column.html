@@ -22,7 +22,9 @@ layout: base
     </header>
 
     {%- if page.image %}
-    <figure class="col-hero"><img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: '' }}"></figure>
+    <figure class="col-hero"><img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: '' }}">
+      {%- if page.image_credit %}<figcaption>背景写真：<a href="{{ page.image_credit_url }}" target="_blank" rel="noopener">{{ page.image_credit }}</a>（Unsplash）</figcaption>{% endif -%}
+    </figure>
     {%- endif %}
 
     <div class="prose">

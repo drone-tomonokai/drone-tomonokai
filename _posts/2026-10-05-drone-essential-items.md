@@ -4,8 +4,10 @@ description: 予備プロペラ、予備バッテリー、microSDカード、風
 category: 飛ばし方
 date: 2026-10-05 12:00:00 +0900
 last_modified_at: 2026-10-10
-image: /assets/img/columns/drone-essential-items.png
-image_alt: オレンジの背景に「ドローン本体のほかに、最低限そろえるもの」の文字と、ドローン・バッテリー・プロペラ・風のアイコン
+image: /assets/img/columns/drone-essential-items.jpg
+image_alt: 「本体のほかに、何を買えばいい？」の問いと「最初はこの5つでいい」の答え。背景は広い草原の写真で、ドローンのカメラ画面のような枠つき
+image_credit: Welcome
+image_credit_url: https://unsplash.com/photos/UgwC4QaV6Wc
 ---
 
 ドローンの持ち物を紹介する記事には、10〜20個のアイテムが並んでいることがよくあります。でも、はじめから全部そろえる必要はありません。この記事では、**最初に必ずそろえるもの**と、**慣れてからでよいもの**を分けて紹介します。

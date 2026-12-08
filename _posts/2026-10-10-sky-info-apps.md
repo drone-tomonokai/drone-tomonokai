@@ -4,8 +4,10 @@ description: 今、自分の上の空では、どんな飛行機が飛び、ど�
 category: 空の知識
 date: 2026-10-10 09:00:00 +0900
 last_modified_at: 2026-10-13
-image: /assets/img/columns/sky-info-apps.png
-image_alt: オレンジの背景に「頭の上の空をのぞいてみよう。飛行機・風・雨雲が見える3つのアプリ」の文字と、ドローン・風・雨雲・飛行機のアイコン
+image: /assets/img/columns/sky-info-apps.jpg
+image_alt: 「いま頭の上、何が飛んでる？」の問いと「無料アプリ3つで見える」の答え。背景は青空に飛行機雲をひく旅客機の写真で、ドローンのカメラ画面のような枠つき
+image_credit: Brigitte Elsner
+image_credit_url: https://unsplash.com/photos/4lnKqLx35rA
 ---
 
 ※この記事には、広告（楽天アフィリエイトのリンク）が含まれます。商品カードには「PR」と表示しています。

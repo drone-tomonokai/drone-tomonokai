@@ -3,8 +3,10 @@ title: 地理院地図で、飛行禁止空域を調べる方法
 description: 空港の周辺と人口集中地区（DID）は、国土地理院の「地理院地図」で無料で確認できます。表示のしかた、色の見方、地図では分からないことまでまとめました。
 category: 制度・ルール
 last_modified_at: 2026-10-06
-image: /assets/img/columns/chiriin-map-airspace.png
-image_alt: オレンジの背景に「地理院地図で、飛行禁止空域を調べる方法」の文字と、ドローン・地図のピン・飛行機・スマホのアイコン
+image: /assets/img/columns/chiriin-map-airspace.jpg
+image_alt: 「飛ばしていい場所、どう調べる？」の問いと「地理院地図で無料で確認できる」の答え。背景は三重県の山なみと森の写真で、ドローンのカメラ画面のような枠つき
+image_credit: Sebastian S
+image_credit_url: https://unsplash.com/photos/lpR4fLvzDMU
 ---
 
 重さ100g以上のドローン（航空法上の「無人航空機」）は、**飛ばす場所によっては国の許可が必要**です。許可が必要な空域のうち、「空港などの周辺」と「人口集中地区（DID）」は、国土地理院の「地理院地図」で誰でも無料で確認できます。
