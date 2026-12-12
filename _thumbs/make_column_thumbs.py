@@ -1,5 +1,5 @@
 # コラムのトップ画像（1200×675）を作るスクリプト
-# 使い方：python3 _thumbs/make_column_thumbs.py            … 9本すべて
+# 使い方：python3 _thumbs/make_column_thumbs.py            … 10本すべて
 #         python3 _thumbs/make_column_thumbs.py <slug> ...  … 指定した記事だけ
 # _thumbs/<slug>.html を書き出し、Chromeで撮影して assets/img/columns/<slug>.jpg に保存します（写真入りなのでJPGで軽くする）。
 # 背景写真は _thumbs/bg/<slug>.jpg（Unsplashの無料写真。出典は各記事の image_credit に記載）
@@ -10,6 +10,7 @@ CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 
 # slug: (カテゴリ, 問い, 答え, 写真の位置)
 COLS = {
+  'no-alcohol-flight':        ('制度・ルール', 'お酒を少しだけ。<br>飛ばしていい？', '量にかかわらず<br>飛ばさない', '50% 60%'),
   'used-drone-registration':  ('制度・ルール', '中古のドローン、<br>登録はそのまま？', '譲ったら<br>15日以内に手続き', '50% 50%'),
   'flight-log-basics':        ('制度・ルール', '飛行日誌は、<br>つけないとダメ？', '特定飛行なら義務。<br>罰金もある', '50% 50%'),
   'sky-info-apps':            ('空の知識', 'いま頭の上、<br>何が飛んでる？', '無料アプリ3つで<br>見える', '50% 50%'),
