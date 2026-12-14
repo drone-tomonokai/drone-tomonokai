@@ -4,9 +4,9 @@ description: 中古のドローンを買う・人に譲るときの機体登録�
 category: 制度・ルール
 date: 2026-12-05 21:00:00 +0900
 image: /assets/img/columns/used-drone-registration.jpg
-image_alt: 「中古のドローン、登録はそのまま？」の問いと「譲ったら15日以内に手続き」の答え。背景は沖縄の田畑と家並みを空から写した写真で、ドローンのカメラ画面のような枠つき
-image_credit: Erik Groh
-image_credit_url: https://unsplash.com/photos/LcjCT7zFy5Q
+image_alt: 「中古のドローン、登録はそのまま？」の問いと「譲ったら15日以内に手続き」の答え。背景は収納ケースの上に置かれたドローンの写真
+image_credit: Motta Produções
+image_credit_url: https://unsplash.com/photos/2i48rmJovzU
 ---
 
 フリマアプリや知り合いから、中古のドローンを譲ってもらう。買い替えで、前の機体を手放す。そんなとき気になるのが「前の持ち主の登録は、どうすればいいの？」ということです。この記事では、国土交通省の資料をもとに、中古の機体をやりとりするときの登録の手続きをまとめます。

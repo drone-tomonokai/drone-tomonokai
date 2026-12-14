@@ -8,6 +8,17 @@ import os, subprocess, sys, tempfile
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 
+# 物の写真を使う記事：主役が問いの帯と答えのカードに隠れないよう、写真の幅・左・上（px）を指定する。
+# 4つめは端のぼかし方（写真が画面に足りない側を、ぼかした同じ写真になじませる）。カメラ画面の枠とRECは付けない
+PHOTO = {
+  'no-alcohol-flight':       (1200, 0, -410, ''),
+  'flight-log-basics':       (1600, -400, -370, ''),
+  'registration-basics':     (960, -170, -260, 'linear-gradient(to right,#000 70%,transparent)'),
+  'drone-essential-items':   (1300, -100, -90, ''),
+  'used-drone-registration': (1000, -100, 180, 'linear-gradient(to bottom,transparent,#000 22%),linear-gradient(to right,#000 75%,transparent)'),
+  'accident-first-steps':    (1250, -200, -505, 'linear-gradient(to right,#000 80%,transparent)'),
+}
+
 # slug: (カテゴリ, 問い, 答え, 写真の位置)
 COLS = {
   'winter-sunset-flight':     ('制度・ルール', '12月の夕方、<br>何時まで飛ばせる？', '日の入りまで。<br>東京は16時半ごろ', '50% 50%'),
@@ -47,15 +58,25 @@ CSS = '''html,body{margin:0}
 
 def html(slug, cat, q, a, pos):
     q = q.replace('<br>', '</span><br><span>')
+    bg = f'<img class="bg" src="bg/{slug}.jpg" style="object-position:{pos}" alt="">'
+    osd, rec = OSD, '<span class="rec"><i></i>REC</span>'
+    if slug in PHOTO:
+        w, x, y, mask = PHOTO[slug]
+        m = f';-webkit-mask-image:{mask};-webkit-mask-composite:source-in' if mask else ''
+        under = f'<img class="bg" src="bg/{slug}.jpg" style="filter:blur(40px);transform:scale(1.2)" alt="">' if mask else ''
+        bg = under + f'<img src="bg/{slug}.jpg" style="position:absolute;width:{w}px;left:{x}px;top:{y}px{m}" alt="">'
+        osd = rec = ''
+        if slug == 'drone-essential-items':  # 元の写真が暗いので明るくする
+            bg = bg.replace('style="', 'style="filter:brightness(1.45);')
     return f'''<!doctype html>
 <html lang="ja"><head><meta charset="utf-8">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@700;900&family=Barlow+Condensed:wght@700&display=block">
 <style>
 {CSS}
 </style></head><body><div class="c">
-<img class="bg" src="bg/{slug}.jpg" style="object-position:{pos}" alt="">
-<div class="shade"></div>{OSD}
-<div class="top"><span class="pill">{cat}</span><span class="rec"><i></i>REC</span></div>
+{bg}
+<div class="shade"></div>{osd}
+<div class="top"><span class="pill">{cat}</span>{rec}</div>
 <div class="q"><span>{q}</span></div>
 <div class="a"><div class="am">A.</div><div class="at">{a}</div></div>
 <div class="brand">{LOGO}ドローン友の会</div>

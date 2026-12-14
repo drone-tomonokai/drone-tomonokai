@@ -4,9 +4,9 @@ description: お酒や薬を飲んだ日に、ドローンを飛ばしてもい�
 category: 制度・ルール
 date: 2026-12-12 20:24:00 +0900
 image: /assets/img/columns/no-alcohol-flight.jpg
-image_alt: 「お酒を少しだけ。飛ばしていい？」の問いと「量にかかわらず飛ばさない」の答え。背景は北海道美瑛町の雪の街並みの写真で、ドローンのカメラ画面のような枠つき
-image_credit: Cuvii
-image_credit_url: https://unsplash.com/photos/QnIqMTn8DpE
+image_alt: 「お酒を少しだけ。飛ばしていい？」の問いと「量にかかわらず飛ばさない」の答え。背景はテーブルに置かれたビールのグラスの写真
+image_credit: Teo Do Rio
+image_credit_url: https://unsplash.com/photos/EUO7L470LXk
 ---
 
 忘年会や新年会、久しぶりの帰省。人が集まると「ドローン、ちょっと飛ばして見せてよ」と言われることもあります。でも、乾杯のあとなら、その日は飛ばせません。この記事では、お酒や薬とドローンの決まりを、航空法と国土交通省の資料をもとにまとめます。

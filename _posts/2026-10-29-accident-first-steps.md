@@ -4,9 +4,9 @@ description: ドローンで人や物にぶつけてしまったら、まず何�
 category: 制度・ルール
 date: 2026-10-29 20:30:00 +0900
 image: /assets/img/columns/accident-first-steps.jpg
-image_alt: 「ぶつけてしまったら、まず何をする？」の問いと「止める・助ける・知らせる」の答え。背景は曇り空の海岸線の写真で、ドローンのカメラ画面のような枠つき
-image_credit: Shai Pal
-image_credit_url: https://unsplash.com/photos/PfMAvZacBoQ
+image_alt: 「ぶつけてしまったら、まず何をする？」の問いと「止める・助ける・知らせる」の答え。背景は落ち葉の地面に置かれたドローンの写真
+image_credit: Artem Korolev
+image_credit_url: https://unsplash.com/photos/alzw3_iPiUw
 ---
 
 どんなに気をつけていても、機体が人や物にぶつかる可能性はゼロにはなりません。そのとき慌てないために、航空法で決められている「事故のときにやること」を、国土交通省の資料をもとにまとめます。

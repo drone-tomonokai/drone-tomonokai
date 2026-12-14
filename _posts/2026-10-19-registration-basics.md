@@ -5,9 +5,9 @@ category: 制度・ルール
 date: 2026-10-19 20:00:00 +0900
 last_modified_at: 2026-12-09
 image: /assets/img/columns/registration-basics.jpg
-image_alt: 「そのドローン、登録が必要？」の問いと「100g以上なら登録が必要」の答え。背景は神奈川県の相模川に浮かぶ小島と道路を空から写した写真で、ドローンのカメラ画面のような枠つき
-image_credit: Roman Davydko
-image_credit_url: https://unsplash.com/photos/2f1pGwCV2Ik
+image_alt: 「そのドローン、登録が必要？」の問いと「100g以上なら登録が必要」の答え。背景は手のひらに載せた小型ドローンの写真
+image_credit: Rodrigo Rodrigues
+image_credit_url: https://unsplash.com/photos/4wxM9-atwOI
 ---
 
 ドローンを買って、箱を開けて、そのまま近所で試し飛行。実はこれ、機体によっては**それだけで違反**になります。分かれ目は「100g」です。
