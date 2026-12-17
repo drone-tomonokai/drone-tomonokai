@@ -1,5 +1,5 @@
 # コラムのトップ画像（1200×675）を作るスクリプト
-# 使い方：python3 _thumbs/make_column_thumbs.py            … 11本すべて
+# 使い方：python3 _thumbs/make_column_thumbs.py            … すべて
 #         python3 _thumbs/make_column_thumbs.py <slug> ...  … 指定した記事だけ
 # _thumbs/<slug>.html を書き出し、Chromeで撮影して assets/img/columns/<slug>.jpg に保存します（写真入りなのでJPGで軽くする）。
 # 背景写真は _thumbs/bg/<slug>.jpg（Unsplashの無料写真。出典は各記事の image_credit に記載）
@@ -12,6 +12,7 @@ CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 # 4つめは端のぼかし方（写真が画面に足りない側を、ぼかした同じ写真になじませる）。カメラ画面の枠とRECは付けない
 PHOTO = {
   'no-alcohol-flight':       (1200, 0, -410, ''),
+  'visual-line-of-sight':    (1500, -120, -315, ''),
   'flight-log-basics':       (1600, -400, -370, ''),
   'registration-basics':     (960, -170, -260, 'linear-gradient(to right,#000 70%,transparent)'),
   'drone-essential-items':   (1300, -100, -90, ''),
@@ -21,6 +22,7 @@ PHOTO = {
 
 # slug: (カテゴリ, 問い, 答え, 写真の位置)
 COLS = {
+  'visual-line-of-sight':     ('制度・ルール', 'スマホの画面を見て<br>飛ばすのは「目視」？', '自分の目で<br>機体を見ること', '50% 50%'),
   'winter-sunset-flight':     ('制度・ルール', '12月の夕方、<br>何時まで飛ばせる？', '日の入りまで。<br>東京は16時半ごろ', '50% 50%'),
   'no-alcohol-flight':        ('制度・ルール', 'お酒を少しだけ。<br>飛ばしていい？', '量にかかわらず<br>飛ばさない', '50% 60%'),
   'used-drone-registration':  ('制度・ルール', '中古のドローン、<br>登録はそのまま？', '譲ったら<br>15日以内に手続き', '50% 50%'),

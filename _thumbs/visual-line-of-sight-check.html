@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&display=block">
+<style>
+html,body{margin:0}
+.c{position:relative;width:1200px;height:675px;overflow:hidden;background:#FFF3EC;font-family:"Zen Kaku Gothic New",sans-serif;color:#000}
+.ttl{position:absolute;left:56px;top:36px;font-weight:900;font-size:44px;letter-spacing:.02em}
+.ttl::before{content:"";display:block;width:56px;height:6px;background:#FF4F00;margin-bottom:18px}
+.g{position:absolute;left:56px;right:56px;top:160px;display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.b{position:relative;background:#fff;border:4px solid #000;border-radius:22px;padding:24px 10px 0;height:300px;box-sizing:border-box;text-align:center}
+.b svg{width:96px;height:96px}
+.h{font-weight:900;font-size:25px;line-height:1.35;margin-top:10px;height:70px;display:grid;place-items:center}
+.tag{display:inline-block;margin-top:12px;font-weight:900;font-size:24px;padding:6px 22px;border-radius:999px}
+.ok .tag{background:#FF4F00;color:#fff}
+.ng{background:#f4f4f4;border-color:#888}
+.ng .tag{background:#fff;color:#555;border:3px solid #888}
+.ok{box-shadow:8px 8px 0 #FF4F00}
+.r{position:absolute;left:56px;right:56px;top:500px;height:120px;border-radius:22px;background:#000;color:#fff;display:flex;flex-direction:column;justify-content:center;text-align:center;font-weight:900;font-size:30px;line-height:1.35}
+.r small{font-size:20px;font-weight:700;margin-top:4px}
+</style></head><body>
+<div class="c">
+  <div class="ttl">「目視」にあたる？ あたらない？</div>
+  <div class="g">
+    <div class="b ok"><svg viewBox="0 0 64 64" fill="none" stroke="#000" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 34s10-16 28-16 28 16 28 16-10 16-28 16S4 34 4 34z" fill="#fff"/><circle cx="32" cy="34" r="9" fill="#FF4F00"/><circle cx="32" cy="34" r="3" fill="#000" stroke="none"/></svg>
+      <div class="h">操縦する人が<br>自分の目で見る</div><span class="tag">あたる</span></div>
+    <div class="b ng"><svg viewBox="0 0 64 64" fill="none" stroke="#555" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="20" r="8" fill="#fff"/><path d="M6 52c0-9 6-16 14-16s14 7 14 16" fill="#fff"/><circle cx="44" cy="22" r="7" fill="#ddd"/><path d="M32 52c0-8 5-14 12-14s12 6 12 14" fill="#ddd"/></svg>
+      <div class="h">補助者（手伝う人）<br>が見る</div><span class="tag">あたらない</span></div>
+    <div class="b ng"><svg viewBox="0 0 64 64" fill="none" stroke="#555" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><rect x="18" y="6" width="28" height="52" rx="5" fill="#fff"/><path d="M28 50h8"/><path d="M24 30l6-6 6 6 6-6" /></svg>
+      <div class="h">もっぱら<br>モニターで見る</div><span class="tag">あたらない</span></div>
+    <div class="b ng"><svg viewBox="0 0 64 64" fill="none" stroke="#555" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="40" r="11" fill="#fff"/><circle cx="46" cy="40" r="11" fill="#fff"/><path d="M14 29l4-14h8l3 14M50 29l-4-14h-8l-3 14M29 38h6"/></svg>
+      <div class="h">双眼鏡やカメラで<br>見る</div><span class="tag">あたらない</span></div>
+  </div>
+  <div class="r">バッテリーの残りを確かめるなど、一時的に画面を見るのは目視の範囲内<small>基本は自分の目で機体を見て、必要なときだけ画面を確かめる</small></div>
+</div></body></html>
