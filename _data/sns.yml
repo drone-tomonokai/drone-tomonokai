@@ -14,15 +14,15 @@
   text: 友だち追加で特典PDF3点。制度が変わったときなどのお知らせも届きます。
 
 - name: X
-  url: "https://x.com/drone_f_club"
-  handle: "@drone_f_club"
+  url: "https://x.com/Drone_tomonokai"
+  handle: "@Drone_tomonokai"
   text: ドローン関連のニュースやあれこれ気になったことを発信しています。
 
 # Instagram は当面投稿しないため、url を空にして表示を止めている（2026-10-23〜）。
-# 再開するときは url に "https://www.instagram.com/drone_friendclub/" を戻す。
+# 再開するときは url に "https://www.instagram.com/drone_tomonokai/" を戻す。
 - name: Instagram
   url: ""
-  handle: "@drone_friendclub"
+  handle: "@drone_tomonokai"
   text: 初心者向けのポイントを、見返しやすい画像にまとめて投稿しています。
 
 - name: YouTube
